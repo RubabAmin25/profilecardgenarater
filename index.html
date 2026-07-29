@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e Profile Card Generator</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="form-container">
+            <h2>Enter Details</h2>
+            <form id="profileForm">
+                <div class="input-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="e.g. enter your name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="roleTitle">Role / Title</label>
+                    <input type="text" id="roleTitle" placeholder="e.g. Web Developer" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="skillTag">Skill Tag</label>
+                    <input type="text" id="skillTag" placeholder="e.g. JavaScript" required>
+                </div>
+                
+                <button type="submit" id="generateBtn" class="btn-generate">Generate Card </button>
+            </form>
+        </div>
+
+        <div class="preview-container is-hidden" id="previewSection">
+            <h2>Your Profile Card</h2>
+            
+            <div class="profile-card" id="printableCard">
+                <div class="card-circle"></div>
+                <div class="avatar" id="cardAvatar">R</div>
+                <h3 id="cardName">Enter your name</h3>
+                <p id="cardRole">Web Developer</p>
+                <span class="skill-badge" id="cardSkill">JavaScript</span>
+            </div>
+
+            <button type="button" class="btn-download" id="downloadBtn">Save / Download PDF 📄</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
